@@ -1,1 +1,1 @@
-# excelanliser
+This application reads Excel files placed in the same project directory using Pandas and an LLM. It analyses the available data based on the user's queries and generates relevant responses. Users can optionally save the AI-generated responses into a new Excel file.
